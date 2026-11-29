@@ -6,7 +6,7 @@
 
 
 /* ============================================
-   1. GLOBAL SETTINGS
+1. GLOBAL SETTINGS
    ============================================ */
 
 * {
@@ -38,30 +38,22 @@ img {
 
 
 /* ============================================
-   2. HEADER AND NAVIGATION
+2. HEADER AND NAVIGATION
    ============================================ */
 
 .site-header {
     position: relative;
     z-index: 10;
-
     width: 100%;
-
-    background-color: #ffffff;
-    border-bottom: 1px solid #dceff2;
-
-    box-shadow: 0 3px 15px rgba(0, 91, 145, 0.07);
+    background-color: #05669c;
+    padding: 15px 40px;
 }
 
 .header-container {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 12px 30px;
-
+    width: 100%;
     display: flex;
     justify-content: space-between;
     align-items: center;
-
     gap: 25px;
 }
 
@@ -71,22 +63,14 @@ img {
     display: flex;
     align-items: center;
     gap: 10px;
-
-    color: #087dbb;
-
-    font-size: 21px;
-    font-weight: 800;
-
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: bold;
     white-space: nowrap;
 }
 
 .brand-logo img {
-    width: 55px;
-    height: 55px;
-
-    object-fit: contain;
-
-    border-radius: 50%;
+    display: none;
 }
 
 /* Navigation List */
@@ -97,47 +81,37 @@ img {
 }
 
 .navigation-list {
+    list-style: none;
     display: flex;
     align-items: center;
-    gap: 7px;
-
-    list-style: none;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
 }
 
 .navigation-list li a {
     display: block;
-
-    padding: 9px 12px;
-
-    color: #526675;
-
-    font-size: 13px;
-    font-weight: 600;
-
-    border-radius: 8px;
-
-    transition:
-        color 0.3s ease,
-        background-color 0.3s ease;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    padding: 0 0 3px 0;
+    border-radius: 0;
+    background-color: transparent;
 }
 
-/* Navigation Hover */
+/* Navigation Hover & Active */
 
-.navigation-list li a:hover {
-    color: #087dbb;
-    background-color: #eaf8fc;
-}
-
-/* Active Navigation */
-
+.navigation-list li a:hover,
 .navigation-list li a.active {
     color: #ffffff;
-    background-color: #087dbb;
+    background-color: transparent;
+    border-bottom: 2px solid #ffffff;
 }
 
 
 /* ============================================
-   3. HERO SECTION
+3. HERO SECTION
    ============================================ */
 
 .hero-section {
@@ -308,7 +282,7 @@ img {
 
 
 /* ============================================
-   4. PROCESS INTRODUCTION
+4. PROCESS INTRODUCTION
    ============================================ */
 
 .process-introduction {
@@ -348,7 +322,7 @@ img {
 
 
 /* ============================================
-   5. LAUNDRY PROCESS SECTION
+5. LAUNDRY PROCESS SECTION
    ============================================ */
 
 .laundry-process {
@@ -464,7 +438,7 @@ img {
 
 
 /* ============================================
-   6. CLOSING SECTION
+6. CLOSING SECTION
    ============================================ */
 
 .process-closing {
@@ -580,7 +554,7 @@ img {
 
 
 /* ============================================
-   7. BACK TO TOP BUTTON
+7. BACK TO TOP BUTTON
    ============================================ */
 
 .back-to-top {
@@ -622,7 +596,7 @@ img {
 
 
 /* ============================================
-   8. FOOTER
+8. FOOTER
    ============================================ */
 
 .site-footer {
@@ -696,7 +670,7 @@ img {
 
 
 /* ============================================
-   9. RESPONSIVE LAYOUT
+9. RESPONSIVE LAYOUT
    ============================================ */
 
 @media (max-width: 950px) {
@@ -740,7 +714,7 @@ img {
 
 
 /* ============================================
-   10. SMALL SCREEN ADJUSTMENTS
+10. SMALL SCREEN ADJUSTMENTS
    ============================================ */
 
 @media (max-width: 600px) {
@@ -749,14 +723,16 @@ img {
         padding: 15px;
     }
 
+    .brand-logo {
+        font-size: 19px;
+    }
+
     .navigation-list {
-        gap: 3px;
+        gap: 10px;
     }
 
     .navigation-list li a {
-        padding: 7px 9px;
-
-        font-size: 12px;
+        font-size: 13px;
     }
 
     .hero-section {
