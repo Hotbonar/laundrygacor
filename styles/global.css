@@ -84,6 +84,25 @@ img {
     font-size: 18px;
 }
 
+.hero-home {
+    min-height: 480px;
+    padding: 140px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-home h2 {
+    font-size: 46px;
+    margin-bottom: 16px;
+}
+
+.hero-home p {
+    font-size: 20px;
+    max-width: 750px;
+}
+
 .content {
     width: 80%;
     margin: 40px auto;
